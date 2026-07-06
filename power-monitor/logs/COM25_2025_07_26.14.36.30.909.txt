@@ -1,0 +1,144 @@
+**********************
+no2:0 eth:0 voc:0 co:0  m:344
+Temperature: 25.67 degrees C
+Relative Humidity: 38.23 %
+CO2: 960.179 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:145
+Temperature: 25.70 degrees C
+Relative Humidity: 38.05 %
+CO2: 953.407 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 25.77 degrees C
+Relative Humidity: 38.03 %
+CO2: 936.068 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:2
+Temperature: 25.84 degrees C
+Relative Humidity: 37.91 %
+CO2: 854.368 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:312
+Temperature: 25.88 degrees C
+Relative Humidity: 37.83 %
+CO2: 828.831 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 25.94 degrees C
+Relative Humidity: 37.52 %
+CO2: 827.167 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:379
+Temperature: 25.97 degrees C
+Relative Humidity: 37.74 %
+CO2: 822.622 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 26.01 degrees C
+Relative Humidity: 37.62 %
+CO2: 823.213 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:234
+Temperature: 26.02 degrees C
+Relative Humidity: 38.19 %
+CO2: 841.414 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:208
+Temperature: 26.05 degrees C
+Relative Humidity: 37.17 %
+CO2: 927.731 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 26.05 degrees C
+Relative Humidity: 37.09 %
+CO2: 897.052 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 26.11 degrees C
+Relative Humidity: 38.38 %
+CO2: 958.840 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:45
+Temperature: 26.18 degrees C
+Relative Humidity: 38.46 %
+CO2: 1220.862 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 26.19 degrees C
+Relative Humidity: 37.50 %
+CO2: 1198.872 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:234
+Temperature: 26.18 degrees C
+Relative Humidity: 36.89 %
+CO2: 1024.192 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:247
+Temperature: 26.22 degrees C
+Relative Humidity: 36.90 %
+CO2: 942.037 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:142
+Temperature: 26.25 degrees C
+Relative Humidity: 36.76 %
+CO2: 896.616 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:217
+Temperature: 26.29 degrees C
+Relative Humidity: 37.00 %
+CO2: 887.175 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:118
+Temperature: 26.32 degrees C
+Relative Humidity: 37.12 %
+CO2: 915.964 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 26.35 degrees C
+Relative Humidity: 36.73 %
+CO2: 943.329 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 26.38 degrees C
+Relative Humidity: 36.52 %
+CO2: 927.482 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:54
+Temperature: 26.34 degrees C
+Relative Humidity: 36.72 %
+CO2: 910.270 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 26.42 degrees C
+Relative Humidity: 37.06 %
+CO2: 899.995 ppm
+
+**********************
+no2:0 eth:0 voc:0 co:0  m:0
+Temperature: 26.42 degrees C
+Relative Humidity: 36.54 %
+CO2: 903.150 ppm
+

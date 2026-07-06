@@ -1,0 +1,52 @@
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+serial number: 247648389	temperature: 247648389	humidity: 0.00
+**********************
+no2:308 eth:168 voc:74 co:241  m:276
+Temperature: 29.51 degrees C
+Relative Humidity: 41.58 %
+CO2: 1918.245 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+serial number: 247648389	temperature: 247648389	humidity: 0.00
+**********************
+no2:309 eth:169 voc:75 co:235  m:324
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+serial number: 247648389	temperature: 247648389	humidity: 0.00
+**********************
+no2:311 eth:170 voc:75 co:237  m:319
+Temperature: 29.51 degrees C
+Relative Humidity: 41.45 %
+CO2: 1547.288 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+serial number: 247648389	temperature: 247648389	humidity: 0.00
+**********************
+no2:312 eth:171 voc:75 co:232  m:305

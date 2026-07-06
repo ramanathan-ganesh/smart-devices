@@ -1,0 +1,24 @@
+Error trying to execute serial number in loop(): Received NACK on transmit of address
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:300 eth:174 voc:80 co:227  m:322
+Temperature: 30.20 degrees C
+Relative Humidity: 43.99 %
+CO2: 725.918 ppm
+
+Error trying to execute serial number in loop(): Received NACK on transmit of address
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:300 eth:175 voc:80 co:234  m:229
+Temperature: 30.17 degrees C
+Relative Humidity: 44.48 %
+CO2: 696.088 ppm
+
+Error trying to execute serial number in loop(): Received NACK on transmit of address
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:299 eth:174 voc:79 co:228  m:307
+Temperature: 30.15 degrees C
+Relative Humidity: 43.88 %
+CO2: 700.461 ppm
+

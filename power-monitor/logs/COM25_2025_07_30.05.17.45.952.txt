@@ -1,0 +1,180 @@
+temperature: 28.45	humidity: 49.50
+**********************
+Temp: 28.45 degrees C
+Relative Humidity: 49.50 %
+CO2: 517.745 ppm
+
+temperature: 28.39	humidity: 48.50
+**********************
+Temp: 28.39 degrees C
+Relative Humidity: 48.50 %
+CO2: 512.944 ppm
+
+temperature: 28.40	humidity: 48.40
+**********************
+Temp: 28.40 degrees C
+Relative Humidity: 48.40 %
+CO2: 499.388 ppm
+
+temperature: 28.44	humidity: 48.56
+**********************
+Temp: 28.44 degrees C
+Relative Humidity: 48.56 %
+CO2: 442.579 ppm
+
+temperature: 28.30	humidity: 49.26
+**********************
+Temp: 28.30 degrees C
+Relative Humidity: 49.26 %
+CO2: 482.596 ppm
+
+temperature: 28.30	humidity: 49.42
+**********************
+Temp: 28.30 degrees C
+Relative Humidity: 49.42 %
+CO2: 503.849 ppm
+
+temperature: 28.16	humidity: 49.95
+**********************
+Temp: 28.16 degrees C
+Relative Humidity: 49.95 %
+CO2: 601.908 ppm
+
+temperature: 28.18	humidity: 49.57
+**********************
+Temp: 28.18 degrees C
+Relative Humidity: 49.57 %
+CO2: 556.795 ppm
+
+temperature: 28.13	humidity: 48.96
+**********************
+Temp: 28.13 degrees C
+Relative Humidity: 48.96 %
+CO2: 533.958 ppm
+
+temperature: 28.18	humidity: 48.86
+**********************
+Temp: 28.18 degrees C
+Relative Humidity: 48.86 %
+CO2: 500.580 ppm
+
+temperature: 28.08	humidity: 48.80
+**********************
+Temp: 28.08 degrees C
+Relative Humidity: 48.80 %
+CO2: 442.245 ppm
+
+temperature: 28.16	humidity: 48.89
+**********************
+Temp: 28.16 degrees C
+Relative Humidity: 48.89 %
+CO2: 388.142 ppm
+
+temperature: 28.06	humidity: 48.91
+**********************
+Temp: 28.06 degrees C
+Relative Humidity: 48.91 %
+CO2: 389.539 ppm
+
+temperature: 28.10	humidity: 49.10
+**********************
+Temp: 28.10 degrees C
+Relative Humidity: 49.10 %
+CO2: 389.971 ppm
+
+temperature: 28.05	humidity: 48.89
+**********************
+Temp: 28.05 degrees C
+Relative Humidity: 48.89 %
+CO2: 391.128 ppm
+
+temperature: 28.11	humidity: 49.74
+**********************
+Temp: 28.11 degrees C
+Relative Humidity: 49.74 %
+CO2: 398.938 ppm
+
+temperature: 28.23	humidity: 50.42
+**********************
+Temp: 28.23 degrees C
+Relative Humidity: 50.42 %
+CO2: 470.534 ppm
+
+temperature: 28.32	humidity: 50.04
+**********************
+Temp: 28.32 degrees C
+Relative Humidity: 50.04 %
+CO2: 763.316 ppm
+
+temperature: 28.28	humidity: 49.33
+**********************
+Temp: 28.28 degrees C
+Relative Humidity: 49.33 %
+CO2: 799.275 ppm
+
+temperature: 28.29	humidity: 49.47
+**********************
+Temp: 28.29 degrees C
+Relative Humidity: 49.47 %
+CO2: 786.967 ppm
+
+temperature: 28.32	humidity: 49.55
+**********************
+Temp: 28.32 degrees C
+Relative Humidity: 49.55 %
+CO2: 760.408 ppm
+
+temperature: 28.33	humidity: 49.13
+**********************
+Temp: 28.33 degrees C
+Relative Humidity: 49.13 %
+CO2: 744.055 ppm
+
+temperature: 28.19	humidity: 48.34
+**********************
+Temp: 28.19 degrees C
+Relative Humidity: 48.34 %
+CO2: 713.960 ppm
+
+temperature: 28.22	humidity: 48.44
+**********************
+Temp: 28.22 degrees C
+Relative Humidity: 48.44 %
+CO2: 411.205 ppm
+
+temperature: 28.19	humidity: 48.29
+**********************
+Temp: 28.19 degrees C
+Relative Humidity: 48.29 %
+CO2: 415.965 ppm
+
+temperature: 28.13	humidity: 49.42
+**********************
+Temp: 28.13 degrees C
+Relative Humidity: 49.42 %
+CO2: 414.167 ppm
+
+temperature: 28.12	humidity: 49.60
+**********************
+Temp: 28.12 degrees C
+Relative Humidity: 49.60 %
+CO2: 430.715 ppm
+
+temperature: 28.11	humidity: 48.76
+**********************
+Temp: 28.11 degrees C
+Relative Humidity: 48.76 %
+CO2: 445.005 ppm
+
+temperature: 28.07	humidity: 48.53
+**********************
+Temp: 28.07 degrees C
+Relative Humidity: 48.53 %
+CO2: 447.453 ppm
+
+temperature: 28.05	humidity: 49.33
+**********************
+Temp: 28.05 degrees C
+Relative Humidity: 49.33 %
+CO2: 469.018 ppm
+

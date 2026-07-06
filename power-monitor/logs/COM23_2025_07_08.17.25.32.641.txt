@@ -1,0 +1,40 @@
+[ 73019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 74019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 75019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 76019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 77019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 78019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 79019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 80019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 81019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 82019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 83019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 84019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 85019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 86019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 87019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 88019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 89019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 90019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 91019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 92019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 93019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 94019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 95019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 96019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 97019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 98019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+M5Stack initializing...
+[   593][E][sd_diskio.cpp:802] sdcard_mount(): f_mount failed: (3) The physical drive cannot work
+[  1094][E][sd_diskio.cpp:126] sdSelectCard(): Select Failed
+OK
+[  1427][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[  1427][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[  1430][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[  1437][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[  1444][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[  3018][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[  4019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[  5019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[  6019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[  7019][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263

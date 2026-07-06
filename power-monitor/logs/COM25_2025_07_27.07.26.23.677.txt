@@ -1,0 +1,199 @@
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x61
+done
+
+Error trying to execute measureLowest(): Error processing error
+Error trying to execute temperature in loop(): Received NACK on transmit of address
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:341 eth:343 voc:88 co:229  m:328
+Temperature: 29.27 degrees C
+Relative Humidity: 35.43 %
+CO2: 1031.274 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x61
+done
+
+Error trying to execute measureLowest(): Error processing error
+Error trying to execute temperature in loop(): Received NACK on transmit of address
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:337 eth:339 voc:88 co:227  m:328
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x61
+done
+
+Error trying to execute measureLowest(): Error processing error
+Error trying to execute temperature in loop(): Received NACK on transmit of address
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:334 eth:334 voc:88 co:226  m:260
+Temperature: 29.34 degrees C
+Relative Humidity: 35.63 %
+CO2: 604.348 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x61
+done
+
+Error trying to execute measureLowest(): Error processing error
+Error trying to execute temperature in loop(): Received NACK on transmit of address
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:347 eth:359 voc:94 co:243  m:602
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 48.30
+**********************
+no2:367 eth:367 voc:97 co:244  m:808
+Temperature: 30.15 degrees C
+Relative Humidity: 59.76 %
+CO2: 472.743 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 47.37
+**********************
+no2:374 eth:368 voc:98 co:241  m:400
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+Error trying to execute measureLowest(): Error processing error
+Error trying to execute temperature in loop(): Not enough data received
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:380 eth:365 voc:97 co:249  m:694
+Temperature: 30.51 degrees C
+Relative Humidity: 53.44 %
+CO2: 478.199 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 43.11
+**********************
+no2:364 eth:346 voc:94 co:237  m:905
+Temperature: 30.60 degrees C
+Relative Humidity: 49.87 %
+CO2: 560.767 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 39.49
+**********************
+no2:344 eth:332 voc:91 co:230  m:382
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 44.89
+**********************
+no2:347 eth:336 voc:93 co:233  m:377
+Temperature: 30.27 degrees C
+Relative Humidity: 34.68 %
+CO2: 618.539 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+Error trying to execute measureLowest(): Error processing error
+Error trying to execute temperature in loop(): Not enough data received
+serial number: 0	temperature: 0	humidity: 0.00
+**********************
+no2:351 eth:328 voc:91 co:233  m:516
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 45.13
+**********************
+no2:352 eth:332 voc:94 co:241  m:825
+Temperature: 30.51 degrees C
+Relative Humidity: 47.74 %
+CO2: 507.808 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 41.33
+**********************
+no2:353 eth:328 voc:93 co:245  m:908
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 38.82
+**********************
+no2:345 eth:322 voc:91 co:235  m:387
+Temperature: 30.47 degrees C
+Relative Humidity: 35.87 %
+CO2: 640.957 ppm
+
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 0
+serial number: 0	temperature: 0	humidity: 38.91
+**********************
+no2:345 eth:319 voc:92 co:237  m:321

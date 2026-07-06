@@ -1,0 +1,25 @@
+*** Booting nRF Connect SDK v3.0.1-9eb5615da66b ***
+*** Using Zephyr OS v4.0.99-77f865b8f8d0 ***
+Starting Connected Battery Scanner
+Registered scan callbacks
+Started scanning...
+Exiting main thread.
+ADDR:00:80:E1:2A:F1:CF (public), ADTYPE:5, TXP:127, RSSI:-38, DSTS:0, DLEN:123, NAME:cBAT, CON:1, SCN:0 DIR:0 SRSP:0 EXT:1 PPHY: LE 1M, SPHY: LE 1M, INTVL:0, SID:0, DATA:63 42 41 54 03 02 01 18 2D F8 EB AF 2C 04 01 85 E2 7D 67 9E 8A 18 CE 11 5F FB BF 9A 9D 09 00 20 FF D7 9B 7F 0A 95 D1 88 E7 95 55 D6 80 26 99 41 E5 6C 7A 5F 62 09 08 3B BD ED CD EF 10 21 92 32 FF FF EF E1 09 05 6A 90 4F FB BD 35 48 20 89 A3 FE 5F BE 9F E0 08 D5 62 EE BB 4B 93 80 08 45 0A DF 5B 9F ED A1 A9 22 01 ED F3 8E DF 20 44 10 80 DB EB DF 7D 20 08 2C 30 FF FD B1 
+ADDR:00:80:E1:2A:F1:CF (public), ADTYPE:5, TXP:127, RSSI:-36, DSTS:0, DLEN:123, NAME:cBAT, CON:1, SCN:0 DIR:0 SRSP:0 EXT:1 PPHY: LE 1M, SPHY: LE 1M, INTVL:0, SID:0, DATA:63 42 41 54 03 02 01 18 2D F8 EB AF 2C 04 01 85 E2 7D 67 9E 8A 18 CE 11 5F FB BF 9A 9D 09 00 20 FF D7 9B 7F 0A 95 D1 88 E7 95 55 D6 80 26 99 41 E5 6C 7A 5F 62 09 08 3B BD ED CD EF 10 21 92 32 FF FF EF E1 09 05 6A 90 4F FB BD 35 48 20 89 A3 FE 5F BE 9F E0 08 D5 62 EE BB 4B 93 80 08 45 0A DF 5B 9F ED A1 A9 22 01 ED F3 8E DF 20 44 10 80 DB EB DF 7D 20 08 2C 30 FF FD B1 
+*** Booting nRF Connect SDK v3.0.1-9eb5615da66b ***
+*** Using Zephyr OS v4.0.99-77f865b8f8d0 ***
+Starting Connected Battery Scanner
+Registered scan callbacks
+Started scanning...
+Exiting main thread.
+*** Booting nRF Connect SDK v3.0.1-9eb5615da66b ***
+*** Using Zephyr OS v4.0.99-77f865b8f8d0 ***
+Starting Connected Battery ScRegistered scan callbacks
+Started scanning...
+Exiting main thread.
+*** Booting nRF Connect SDK v3.0.1-9eb5615da66b ***
+*** Using Zephyr OS v4.0.99-77f865b8f8d0 ***
+Starting Connected Battery Scanner
+Registered scan callbacks
+Started scanning...
+Exiting main thread.

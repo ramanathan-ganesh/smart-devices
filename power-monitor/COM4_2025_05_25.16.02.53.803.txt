@@ -1,0 +1,23 @@
+65659;15.900000;20.085148;15.000000;52.599998
+66738;15.100000;17.622770;11.900000;58.099998
+67816;27.799999;15.739602;9.900000;51.500000
+68894;15.600000;20.184162;15.400000;53.099998
+69972;18.799999;18.663368;15.300000;58.000000
+71050;19.900000;19.154457;15.200000;51.799999
+72128;18.299999;20.901979;16.299999;53.900002
+73206;16.000000;16.662378;10.300000;57.799999
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13864
+load:0x40080400,len:3608
+entry 0x400805f0
+M5Stack initializing...
+[   362][E][sd_diskio.cpp:199] sdCommand(): Card Failed! cmd: 0x00
+[   362][E][sd_diskio.cpp:802] sdcard_mount(): f_mount failed: (3) The physical drive cannot work
+[   666][E][sd_diskio.cpp:199] sdCommand(): Card Failed! cmd: 0x00
+OK

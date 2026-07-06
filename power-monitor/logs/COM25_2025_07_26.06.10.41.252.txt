@@ -1,0 +1,363 @@
+**********************
+Temperature: 27.58 degrees C
+Relative Humidity: 45.52 %
+CO2: 520.562 ppm
+
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 27.51 degrees C
+Relative Humidity: 45.55 %
+CO2: 521.443 ppm
+
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 27.54 degrees C
+Relative Humidity: 45.76 %
+CO2: 520.871 ppm
+
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH
+**********************
+Temperature: 0.00 degrees C
+Humidity: 0.01% rH

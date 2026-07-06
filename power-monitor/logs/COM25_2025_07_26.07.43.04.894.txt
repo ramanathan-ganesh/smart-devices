@@ -1,0 +1,18 @@
+**********************
+no2:-2 eth:-2 voc:-2 co:-2  m:278
+Temperature: 28.80 degrees C
+Relative Humidity: 43.60 %
+CO2: 1065.310 ppm
+
+**********************
+no2:-2 eth:-2 voc:-2 co:-2  m:284
+Temperature: 28.80 degrees C
+Relative Humidity: 43.33 %
+CO2: 1155.598 ppm
+
+**********************
+no2:-2 eth:-2 voc:-2 co:-2  m:290
+Temperature: 28.80 degrees C
+Relative Humidity: 42.82 %
+CO2: 1211.317 ppm
+

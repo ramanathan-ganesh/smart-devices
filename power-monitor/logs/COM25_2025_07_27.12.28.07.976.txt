@@ -1,0 +1,14 @@
+temperature: 24.35	humidity: 47.22
+**********************
+no2:521 eth:586 voc:355 co:465  m:937
+Temp: 24.35 degrees C
+Relative Humidity: 47.22 %
+CO2: 560.448 ppm
+
+temperature: 24.40	humidity: 46.16
+**********************
+no2:481 eth:551 voc:328 co:424  m:742
+Temp: 24.40 degrees C
+Relative Humidity: 46.16 %
+CO2: 588.775 ppm
+

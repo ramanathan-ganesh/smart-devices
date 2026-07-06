@@ -1,0 +1,80 @@
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389
+Scanning...
+I2C device found at address 0x08
+I2C device found at address 0x36
+I2C device found at address 0x44
+I2C device found at address 0x61
+done
+
+serialNumber: 247648389

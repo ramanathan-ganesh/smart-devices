@@ -1,0 +1,6 @@
+*** Booting nRF Connect SDK v3.0.1-9eb5615da66b ***
+*** Using Zephyr OS v4.0.99-77f865b8f8d0 ***
+Starting Connected Battery Scanner
+Registered scan callbacks
+Started scanning...
+Exiting main thread.
